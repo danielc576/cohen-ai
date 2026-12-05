@@ -1,6 +1,6 @@
 # Cohen AI
 
-One-page website for **Cohen AI** by Daniel Cohen: AI assistants that connect to a company's data, so teams can ask questions in plain words and get answers in seconds.
+One-page website for **Cohen AI** by Daniel Cohen: AI agents that connect to a company's data, so teams can ask questions in plain words and get answers in seconds.
 
 ## Files
 
