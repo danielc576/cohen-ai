@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<!-- Source for the Facebook images in resources/. Open with ?ad=<name>&lang=en|he.
+     Render all of them with: node resources/src/render.mjs -->
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="../../assets/avatars.js"></script>
+<style>
+:root{color-scheme:light;--font:Inter,Heebo,sans-serif;--ink:#0f172a;--body:#334155;--muted:#64748b;--line:#e2e8f0;--blue:#2563eb;--blue-ink:#1d4ed8;--green:#16a34a;--red:#dc2626}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+body{font-family:var(--font);color:var(--ink);-webkit-font-smoothing:antialiased;overflow:hidden}
+.ad{position:relative;overflow:hidden}
+h1{font-weight:900;letter-spacing:-.04em;line-height:1.02}
+:lang(he) h1{font-weight:800;letter-spacing:-.01em;line-height:1.1}
+.ic{display:inline-block;flex:none}
+[dir=rtl] .flip{transform:scaleX(-1)}
+.ltr{direction:ltr;unicode-bidi:isolate}
+
+/* dark brand background with blue glows */
+.dark{color:#fff;background:radial-gradient(900px 700px at 92% -5%,rgba(59,130,246,.55),transparent 60%),radial-gradient(800px 600px at -5% 105%,rgba(34,211,238,.2),transparent 60%),linear-gradient(160deg,#0c1738,#080e24)}
+[dir=rtl] .dark{background:radial-gradient(900px 700px at 8% -5%,rgba(59,130,246,.55),transparent 60%),radial-gradient(800px 600px at 105% 105%,rgba(34,211,238,.2),transparent 60%),linear-gradient(200deg,#0c1738,#080e24)}
+.grad{background:linear-gradient(90deg,#60a5fa,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.grad-dk{background:linear-gradient(90deg,#2563eb,#0d9488);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.brand{display:inline-flex;align-items:center;gap:14px;font-weight:800;letter-spacing:-.02em}
+.mark{display:grid;place-items:center;background:linear-gradient(135deg,#3b82f6,#1d4ed8);box-shadow:0 6px 18px -6px rgba(37,99,235,.7)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--blue);color:#fff;font-weight:800;white-space:nowrap;box-shadow:0 14px 30px -10px rgba(37,99,235,.8)}
+.btn.white{background:#fff;color:var(--blue-ink);box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
+.av{border-radius:50%;overflow:hidden;flex:none;position:relative;display:block}
+.av svg{display:block;width:100%;height:100%}
+.online{position:absolute;inset-inline-end:4%;bottom:4%;width:22%;height:22%;border-radius:50%;background:#22c55e;border:3px solid #fff}
+.avw{position:relative;flex:none;display:block}
+.avw .online{inset-inline-end:2%;bottom:2%}
+.bubble-u{background:var(--blue);color:#fff;border-radius:22px;border-end-end-radius:6px;width:fit-content;margin-inline-start:auto}
+.bubble-a{background:#f1f5f9;color:var(--ink);border-radius:22px;border-end-start-radius:6px}
+
+/* ---------- ad1: product wow, 1080x1080 ---------- */
+#ad1{width:1080px;height:1080px;padding:64px 72px}
+#ad1 .top{display:flex;justify-content:space-between;align-items:center}
+#ad1 .brand{font-size:32px}#ad1 .mark{width:56px;height:56px;border-radius:14px}
+#ad1 .tag{font-size:22px;font-weight:600;color:#bfdbfe;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:10px 20px;border-radius:999px}
+#ad1 h1{font-size:76px;margin-top:44px}
+:lang(he) #ad1 h1 .grad{display:block}
+#ad1 .left{position:absolute;top:500px;inset-inline-start:72px;width:420px}
+#ad1 .feats{list-style:none;display:grid;gap:26px}
+#ad1 .feats li{display:flex;align-items:center;gap:18px;font-size:27px;font-weight:600;line-height:1.25;color:#e2e8f0}
+#ad1 .feats .ib{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:rgba(96,165,250,.16);color:#7dd3fc;flex:none}
+#ad1 .btn{margin-top:44px;font-size:30px;height:82px;padding:0 36px;border-radius:18px}
+#ad1 .phone{position:absolute;top:470px;inset-inline-end:60px;width:470px;height:760px;background:#0f172a;border-radius:66px;padding:14px;box-shadow:0 0 0 2px #334155,0 50px 90px -20px rgba(0,0,0,.7),0 0 120px -10px rgba(59,130,246,.45)}
+#ad1 .screen{position:relative;height:100%;background:#fff;border-radius:52px;padding:50px 22px 0;color:var(--ink);overflow:hidden}
+#ad1 .notch{position:absolute;top:14px;left:50%;width:120px;height:30px;margin-left:-60px;background:#0f172a;border-radius:20px}
+#ad1 .chead{display:flex;align-items:center;gap:14px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+#ad1 .chead .avw .av{width:58px;height:58px}
+#ad1 .chead b{display:block;font-size:22px}
+#ad1 .chead small{display:flex;align-items:center;gap:7px;font-size:15px;color:var(--green);font-weight:600}
+#ad1 .chead small i{width:8px;height:8px;border-radius:50%;background:#22c55e}
+#ad1 .bubble-u{font-size:20px;padding:14px 18px;margin-top:20px}
+#ad1 .card{margin-top:16px;background:#f8fafc;border:1px solid var(--line);border-radius:24px;border-end-start-radius:6px;padding:20px 22px}
+#ad1 .card .lbl{font-size:16px;font-weight:600;color:var(--muted)}
+#ad1 .card .big{font-size:52px;font-weight:900;letter-spacing:-.03em;line-height:1.1;margin-top:2px}
+#ad1 .up{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:16px;font-weight:700;color:#15803d;background:#dcfce7;padding:5px 12px;border-radius:999px}
+#ad1 .chart{display:flex;align-items:flex-end;gap:10px;height:92px;margin-top:18px}
+#ad1 .chart i{flex:1;border-radius:7px 7px 3px 3px;background:#cbd5e1}
+#ad1 .chart i:last-child{background:linear-gradient(#60a5fa,#2563eb)}
+#ad1 .card p{font-size:17px;line-height:1.4;margin-top:14px;color:var(--body)}
+#ad1 .acts{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+#ad1 .acts span{font-size:15px;font-weight:600;color:var(--blue-ink);border:1.5px solid #bfdbfe;background:#fff;padding:7px 12px;border-radius:999px}
+#ad1 .meta{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--muted);margin-top:10px}
+
+/* ---------- ad2: before / after, 1080x1350 ---------- */
+#ad2{width:1080px;height:1350px;padding:72px;background:linear-gradient(180deg,#f8fafc,#eef2ff)}
+#ad2 h1{font-size:88px;color:var(--ink)}
+#ad2 .panel{position:relative;border-radius:30px;padding:34px 36px}
+#ad2 .before{margin-top:44px;background:#fff;border:2px solid #e2e8f0}
+#ad2 .ptag{display:inline-flex;align-items:center;gap:10px;font-size:22px;font-weight:800;padding:8px 18px;border-radius:999px}
+#ad2 .before .ptag{background:#fee2e2;color:#b91c1c}
+#ad2 .stamp{position:absolute;top:30px;inset-inline-end:34px;display:flex;align-items:center;gap:10px;font-size:44px;font-weight:900;color:#b91c1c;letter-spacing:-.02em}
+#ad2 .mail{display:grid;gap:12px;margin-top:22px}
+#ad2 .m{display:flex;gap:14px;align-items:flex-start;opacity:.9}
+#ad2 .m .who{width:42px;height:42px;border-radius:50%;background:#e2e8f0;color:#475569;font-size:17px;font-weight:800;display:grid;place-items:center;flex:none}
+#ad2 .m div{background:#f1f5f9;border-radius:16px;padding:12px 18px;font-size:23px;color:#334155;line-height:1.35}
+#ad2 .m small{display:block;font-size:15px;color:#94a3b8;font-weight:600;margin-top:2px}
+#ad2 .m.late small{color:#dc2626}
+#ad2 .arrow{position:relative;z-index:2;width:76px;height:76px;margin:-22px auto;border-radius:50%;background:var(--blue);display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(37,99,235,.8);border:5px solid #f1f5ff}
+#ad2 .after{color:#fff;background:radial-gradient(500px 300px at 90% 0%,rgba(59,130,246,.5),transparent 70%),linear-gradient(160deg,#0f1d47,#0a1230);box-shadow:0 30px 60px -24px rgba(15,23,42,.6)}
+#ad2 .after .ptag{background:rgba(34,211,238,.15);color:#67e8f9}
+#ad2 .after .stamp{color:#4ade80}
+#ad2 .bubble-u{font-size:24px;padding:14px 22px;margin-top:24px}
+#ad2 .ans{display:flex;gap:14px;align-items:flex-end;margin-top:14px}
+#ad2 .ans .av{width:58px;height:58px}
+#ad2 .bubble-a{font-size:24px;line-height:1.4;padding:18px 22px;flex:1}
+#ad2 .top3{display:grid;gap:10px;margin-top:14px}
+#ad2 .top3 div{display:grid;grid-template-columns:2.2em 1fr 3.2em;gap:12px;align-items:center;font-size:19px;font-weight:700;color:#475569}
+#ad2 .top3 i{display:block;height:14px;border-radius:8px;background:linear-gradient(90deg,#60a5fa,#2563eb)}
+[dir=rtl] #ad2 .top3 i{background:linear-gradient(270deg,#60a5fa,#2563eb)}
+#ad2 .top3 b{text-align:end;color:var(--blue-ink)}
+#ad2 .bubble-a b{color:var(--blue-ink)}
+#ad2 .foot{position:absolute;inset-inline:72px;bottom:64px;display:flex;justify-content:space-between;align-items:center}
+#ad2 .brand{font-size:34px}#ad2 .mark{width:58px;height:58px;border-radius:15px}
+#ad2 .btn{font-size:30px;height:80px;padding:0 34px;border-radius:18px}
+
+/* ---------- ad3: meet your AI team, 1080x1080 ---------- */
+#ad3{width:1080px;height:1080px;padding:68px 72px;background:radial-gradient(700px 500px at 0% 0%,#dbeafe,transparent 70%),radial-gradient(700px 500px at 100% 100%,#ccfbf1,transparent 70%),#f8fafc}
+#ad3 h1{font-size:86px}
+#ad3 .sub{font-size:29px;line-height:1.35;color:var(--body);margin-top:18px;max-width:900px}
+#ad3 .team{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+#ad3 .mate{background:#fff;border-radius:32px;padding:30px 28px 28px;text-align:center;box-shadow:0 2px 4px rgba(15,23,42,.04),0 30px 60px -30px rgba(15,23,42,.35)}
+#ad3 .mate .avw{width:190px;height:190px;margin:0 auto}
+#ad3 .mate .av{width:190px;height:190px;box-shadow:0 0 0 8px #eff6ff}
+#ad3 .mate.s .av{box-shadow:0 0 0 8px #ecfdf5}
+#ad3 .mate h2{font-size:38px;font-weight:800;margin-top:18px;letter-spacing:-.02em}
+#ad3 .mate .role{font-size:21px;color:var(--muted);font-weight:600}
+#ad3 .say{margin-top:18px;background:#eff6ff;color:#1e3a8a;border-radius:20px;padding:16px 18px;font-size:22px;line-height:1.35;font-weight:600;text-align:start}
+#ad3 .mate.s .say{background:#ecfdf5;color:#134e4a}
+#ad3 .foot{position:absolute;inset-inline:72px;bottom:60px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+#ad3 .brand{font-size:32px}#ad3 .mark{width:56px;height:56px;border-radius:14px}
+#ad3 .btn{font-size:29px;height:78px;padding:0 32px;border-radius:18px}
+
+/* ---------- ad4: story, 1080x1920 (keep ~250px top and ~340px bottom clear) ---------- */
+#ad4{width:1080px;height:1920px;padding:250px 72px 0}
+#ad4 .brand{font-size:36px}#ad4 .mark{width:62px;height:62px;border-radius:16px}
+#ad4 h1{font-size:96px;margin-top:44px}
+#ad4 .chat{margin-top:56px;display:grid;gap:18px}
+#ad4 .bubble-u{font-size:30px;padding:18px 26px}
+#ad4 .ans{display:flex;gap:16px;align-items:flex-end}
+#ad4 .ans .av{width:72px;height:72px;box-shadow:0 0 0 3px rgba(255,255,255,.25)}
+#ad4 .bubble-a{background:#fff;font-size:30px;line-height:1.35;padding:20px 26px}
+#ad4 .bubble-a b{color:var(--blue-ink)}
+#ad4 .gap{height:14px}
+#ad4 .cta{position:absolute;inset-inline:72px;top:1420px;text-align:center}
+#ad4 .btn{width:100%;font-size:40px;height:108px;border-radius:22px}
+#ad4 .cta p{margin-top:22px;font-size:28px;color:#cbd5e1}
+
+/* ---------- cover, 1640x624 (key content in the middle, clear of the profile picture) ---------- */
+#cover{width:1640px;height:624px;display:flex;align-items:center;justify-content:center;gap:56px;padding:0 290px}
+#cover .txt{flex:1}
+#cover .tag{display:inline-block;font-size:19px;font-weight:600;color:#bfdbfe;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:7px 16px;border-radius:999px}
+#cover h1{font-size:62px;margin-top:20px}
+#cover .sub{margin-top:20px;font-size:23px;color:#cbd5e1}
+#cover .demo{position:relative;width:440px;flex:none}
+#cover .faces{display:flex;margin-bottom:-26px;padding-inline-start:26px;position:relative;z-index:2}
+#cover .faces .av{width:92px;height:92px;border:4px solid #0c1738}
+#cover .faces .av+.av{margin-inline-start:-18px}
+#cover .card{background:#fff;color:var(--ink);border-radius:26px;padding:42px 24px 22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+#cover .bubble-u{font-size:18px;padding:11px 16px}
+#cover .bubble-a{font-size:18px;line-height:1.4;padding:13px 16px;margin-top:12px}
+#cover .bubble-a b{color:var(--blue-ink)}
+
+/* ---------- profile, 720x720 ---------- */
+#profile{width:720px;height:720px;display:grid;place-items:center;background:radial-gradient(420px 420px at 35% 25%,#60a5fa,transparent 70%),linear-gradient(145deg,#2563eb,#1e3a8a)}
+</style>
+</head>
+<body>
+<script>
+const ICON={
+ bolt:'<svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>',
+ plug:'<svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>',
+ lock:'<svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
+ arrow:'<svg class="ic flip" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+ down:'<svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>',
+ clock:'<svg class="ic" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+ zap:'<svg class="ic" width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>',
+ up:'<svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4 3 16h18Z"/></svg>',
+ smallZap:'<svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>',
+};
+const MARK=(s)=>`<span class="mark"><svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3.5 20.5l1.4-4.6A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 14v-1.5M12.5 14v-4M16.5 14v-6.5"/></svg></span>`;
+const AV=(who,online)=>online?`<span class="avw"><span class="av">${avatarSVG(who)}</span><i class="online"></i></span>`:`<span class="av">${avatarSVG(who)}</span>`;
+
+const T={
+en:{
+ tag:'AI assistant for your business',
+ a1h1:'Ask your business anything.',a1h2:'Get the answer in seconds.',
+ f1:'Answers in seconds, in plain words',f2:'Connects to your Excel, CRM and ERP',f3:'Safe and private',
+ cta:'Book a free call',cta30:'Book a free 30-min call',
+ emma:'Emma',sofia:'Sofia',online:'AI assistant · online',
+ q1:'How much did we sell this week?',lbl:'Sales this week',big:'$482,000',upTxt:'12% vs last week',
+ growth:'Most of the growth came from 2 new customers in the north.',act1:'Send to sales team',act2:'Full report',meta:'Answered in 2.8 sec',
+ a2h:'Still waiting days for a report?',today:'Today',days:'Days',
+ m1:'Can you send me last month\'s sales by customer?',m1t:'You · Sun 09:12',
+ m2:'Sure, I\'ll pull it from the system. Should be ready Wednesday.',m2t:'Analyst · Sun 11:40',
+ m3:'Any update? I need it for the meeting.',m3t:'You · Tue 16:05',
+ withAI:'With an AI assistant',secs:'Seconds',
+ q2:'Last month\'s sales by customer?',
+ a2:'<b>$1.2M</b> from 86 customers. Your top 3 bought 41% of it. Want the full list in Excel?',
+ a3h1:'Meet your new',a3h2:'AI team.',a3sub:'Emma and Sofia answer any question about your business, in seconds.',
+ role1:'Sales and management',role2:'Operations and customers',
+ say1:'“Sales are up 12% this week. Want the details?”',say2:'“7 orders are late today. Should I update the customers?”',
+ a4h1:'What if you could just',a4h2:'ask your business?',
+ s1q:'How much did we sell this week?',s1a:'<b>$482,000</b>, up 12% on last week.',
+ s2q:'Which orders are late?',s2a:'<b>7 orders.</b> 5 are waiting for the same supplier.',
+ s3q:'Which deals might we lose?',s3a:'<b>4 deals</b> have gone quiet, worth $260,000.',
+ a4sub:'Safe and private · Works with your data',
+ coverH1:'Ask your business.',coverH2:'Get answers in seconds.',coverSub:'AI assistants on your own data · Free 30-min call',
+ cq:'Which orders are late today?',ca:'<b>7 orders.</b> 5 are waiting for the same supplier. Should I update the customers?'
+},
+he:{
+ tag:'עוזר AI לעסק שלכם',
+ a1h1:'שאלו את העסק כל שאלה.',a1h2:'קבלו תשובה תוך שניות.',
+ f1:'תשובות תוך שניות, במילים פשוטות',f2:'מתחבר לאקסל ולמערכות שלכם',f3:'בטוח ופרטי',
+ cta:'לשיחה חינם',cta30:'לשיחת היכרות חינם (30 דק\')',
+ emma:'אמה',sofia:'סופיה',online:'עוזרת AI · מחוברת',
+ q1:'כמה מכרנו השבוע?',lbl:'מכירות השבוע',big:'<span class="ltr">482,000 ₪</span>',upTxt:'12% לעומת שבוע שעבר',
+ growth:'רוב הצמיחה הגיעה משני לקוחות חדשים בצפון.',act1:'שלחי לצוות המכירות',act2:'לדוח המלא',meta:'נענה תוך 2.8 שניות',
+ a2h:'עדיין מחכים ימים לדוח?',today:'היום',days:'ימים',
+ m1:'אפשר לקבל את המכירות של החודש שעבר לפי לקוח?',m1t:'אתם · א\' 09:12',
+ m2:'בטח, אוציא את זה מהמערכת. יהיה מוכן עד רביעי.',m2t:'אנליסט · א\' 11:40',
+ m3:'יש עדכון? אני צריך את זה לפגישה.',m3t:'אתם · ג\' 16:05',
+ withAI:'עם עוזר AI',secs:'שניות',
+ q2:'המכירות של החודש שעבר לפי לקוח?',
+ a2:'<b>1.2 מיליון ₪</b> מ-86 לקוחות. 3 הגדולים קנו 41% מזה. לשלוח לכם את הרשימה המלאה באקסל?',
+ a3h1:'הכירו את',a3h2:'צוות ה-AI החדש שלכם.',a3sub:'אמה וסופיה עונות על כל שאלה על העסק שלכם, תוך שניות.',
+ role1:'מכירות והנהלה',role2:'תפעול ולקוחות',
+ say1:'"המכירות עלו ב-12% השבוע. רוצים פירוט?"',say2:'"7 הזמנות מתעכבות היום. לעדכן את הלקוחות?"',
+ a4h1:'מה אם הייתם יכולים',a4h2:'פשוט לשאול את העסק?',
+ s1q:'כמה מכרנו השבוע?',s1a:'<b class="ltr">482,000 ₪</b>, עלייה של 12% מהשבוע שעבר.',
+ s2q:'אילו הזמנות מתעכבות?',s2a:'<b>7 הזמנות.</b> 5 מהן מחכות לאותו ספק.',
+ s3q:'אילו עסקאות אנחנו עלולים להפסיד?',s3a:'<b>4 עסקאות</b> נתקעו, בשווי <span class="ltr">260,000 ₪</span>.',
+ a4sub:'בטוח ופרטי · עובד עם הנתונים שלכם',
+ coverH1:'שאלו את העסק.',coverH2:'תשובות תוך שניות.',coverSub:'עוזרי AI על הנתונים שלכם · שיחת היכרות חינם',
+ cq:'אילו הזמנות מתעכבות היום?',ca:'<b>7 הזמנות.</b> 5 מהן מחכות לאותו ספק. לעדכן את הלקוחות?'
+}};
+
+const p=new URLSearchParams(location.search),lang=p.get('lang')==='he'?'he':'en',ad=p.get('ad')||'ad1',t=T[lang];
+document.documentElement.lang=lang;document.documentElement.dir=lang==='he'?'rtl':'ltr';
+const brand=(size)=>`<span class="brand">${MARK(size)}<span class="ltr">Cohen AI</span></span>`;
+
+const ADS={
+ad1:()=>`<div class="ad dark" id="ad1">
+  <div class="top">${brand(30)}<span class="tag">${t.tag}</span></div>
+  <h1>${t.a1h1} <span class="grad">${t.a1h2}</span></h1>
+  <div class="left">
+    <ul class="feats"><li><span class="ib">${ICON.bolt}</span>${t.f1}</li><li><span class="ib">${ICON.plug}</span>${t.f2}</li><li><span class="ib">${ICON.lock}</span>${t.f3}</li></ul>
+    <span class="btn white">${t.cta} ${ICON.arrow}</span>
+  </div>
+  <div class="phone"><div class="screen"><span class="notch"></span>
+    <div class="chead">${AV('emma',true)}<span><b>${t.emma}</b><small><i></i>${t.online}</small></span></div>
+    <div class="bubble-u">${t.q1}</div>
+    <div class="card">
+      <div class="lbl">${t.lbl}</div><div class="big">${t.big}</div>
+      <span class="up">${ICON.up}${t.upTxt}</span>
+      <div class="chart"><i style="height:42%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:63%"></i><i style="height:58%"></i><i style="height:72%"></i><i style="height:100%"></i></div>
+      <p>${t.growth}</p>
+      <div class="acts"><span>${t.act1}</span><span>${t.act2}</span></div>
+    </div>
+    <div class="meta">${ICON.smallZap}${t.meta}</div>
+  </div></div>
+</div>`,
+ad2:()=>`<div class="ad" id="ad2">
+  <h1>${t.a2h}</h1>
+  <div class="panel before">
+    <span class="ptag">${t.today}</span><span class="stamp">${ICON.clock}${t.days}</span>
+    <div class="mail">
+      <div class="m"><span class="who">${lang==='he'?'א':'Y'}</span><div>${t.m1}<small>${t.m1t}</small></div></div>
+      <div class="m"><span class="who">${lang==='he'?'נ':'A'}</span><div>${t.m2}<small>${t.m2t}</small></div></div>
+      <div class="m late"><span class="who">${lang==='he'?'א':'Y'}</span><div>${t.m3}<small>${t.m3t}</small></div></div>
+    </div>
+  </div>
+  <div class="arrow">${ICON.down}</div>
+  <div class="panel after">
+    <span class="ptag">${t.withAI}</span><span class="stamp">${ICON.zap}${t.secs}</span>
+    <div class="bubble-u">${t.q2}</div>
+    <div class="ans">${AV('emma')}<div class="bubble-a">${t.a2}<div class="top3"><div><span>#1</span><i style="width:100%"></i><b>18%</b></div><div><span>#2</span><i style="width:72%"></i><b>13%</b></div><div><span>#3</span><i style="width:55%"></i><b>10%</b></div></div></div></div>
+  </div>
+  <div class="foot">${brand(32)}<span class="btn">${t.cta} ${ICON.arrow}</span></div>
+</div>`,
+ad3:()=>`<div class="ad" id="ad3">
+  <h1>${t.a3h1}<br><span class="grad-dk">${t.a3h2}</span></h1>
+  <p class="sub">${t.a3sub}</p>
+  <div class="team">
+    <div class="mate">${AV('emma',true)}<h2>${t.emma}</h2><div class="role">${t.role1}</div><div class="say">${t.say1}</div></div>
+    <div class="mate s">${AV('sofia',true)}<h2>${t.sofia}</h2><div class="role">${t.role2}</div><div class="say">${t.say2}</div></div>
+  </div>
+  <div class="foot">${brand(30)}<span class="btn">${t.cta30} ${ICON.arrow}</span></div>
+</div>`,
+ad4:()=>`<div class="ad dark" id="ad4">
+  ${brand(34)}
+  <h1>${t.a4h1} <span class="grad">${t.a4h2}</span></h1>
+  <div class="chat">
+    <div class="bubble-u">${t.s1q}</div><div class="ans">${AV('emma')}<div class="bubble-a">${t.s1a}</div></div>
+    <div class="gap"></div>
+    <div class="bubble-u">${t.s2q}</div><div class="ans">${AV('sofia')}<div class="bubble-a">${t.s2a}</div></div>
+    <div class="gap"></div>
+    <div class="bubble-u">${t.s3q}</div><div class="ans">${AV('emma')}<div class="bubble-a">${t.s3a}</div></div>
+  </div>
+  <div class="cta"><span class="btn white">${t.cta30}</span><p>${t.a4sub}</p></div>
+</div>`,
+cover:()=>`<div class="ad dark" id="cover">
+  <div class="txt"><span class="tag">${t.tag}</span><h1>${t.coverH1}<br><span class="grad">${t.coverH2}</span></h1><p class="sub">${t.coverSub}</p></div>
+  <div class="demo">
+    <div class="faces">${AV('emma')}${AV('sofia')}</div>
+    <div class="card"><div class="bubble-u">${t.cq}</div><div class="bubble-a">${t.ca}</div></div>
+  </div>
+</div>`,
+profile:()=>`<div class="ad" id="profile"><svg width="430" height="430" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 12px 30px rgba(15,23,42,.35))"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3.5 20.5l1.4-4.6A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 14v-1.5M12.5 14v-4M16.5 14v-6.5" stroke="#a5f3fc"/></svg></div>`
+};
+document.body.innerHTML=ADS[ad]();
+</script>
+</body>
+</html>
