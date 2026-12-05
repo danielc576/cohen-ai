@@ -487,8 +487,9 @@ render();
 <style>
 footer{padding-block:26px;font-size:15px;color:var(--muted);border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+footer .flinks a{color:inherit;text-decoration:none}footer .flinks a:hover{color:var(--ink);text-decoration:underline}
 </style>
-<footer><div class="wrap"><span>© <span id="yr">2026</span> <span class="ltr">Cohen AI</span> · <span data-i18n="footName">דניאל כהן</span></span><span data-i18n="footLangs">ישראל · עברית ואנגלית</span></div></footer>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> <span class="ltr">Cohen AI</span> · <span data-i18n="footName">דניאל כהן</span></span><span class="flinks"><a data-i18n="footWa" data-i18n-href="waHref" href="https://wa.me/972547522180?text=%D7%94%D7%99%D7%99%20%D7%93%D7%A0%D7%99%D7%90%D7%9C%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%95%D7%A2%20%D7%A9%D7%99%D7%97%D7%94%20%D7%97%D7%99%D7%A0%D7%9D%20%D7%A2%D7%9C%20%D7%A1%D7%95%D7%9B%D7%9F%20AI." target="_blank" rel="noopener">וואטסאפ</a> · <a class="ltr" data-i18n-href="mailHref" href="mailto:danielc576@gmail.com?subject=%D7%A9%D7%99%D7%97%D7%94%20%D7%97%D7%99%D7%A0%D7%9D%20-%20%D7%A1%D7%95%D7%9B%D7%9F%20AI">danielc576@gmail.com</a></span></div></footer>
 
 <script>
 {
@@ -535,7 +536,7 @@ f1:"years building software",f2b:"Millions",f2:"of rows of company data my AI ag
 ctaH:"Let's see what AI can do for your business.",ctaP:"A free 30-minute call. No slides, no pressure. Just a clear answer.",
 wa:"WhatsApp me",waHref:"https://wa.me/972547522180?text=Hi%20Daniel%2C%20I%27d%20like%20to%20book%20a%20free%20call%20about%20an%20AI%20agent.",
 mail:"Email me",mailHref:"mailto:danielc576@gmail.com?subject=Free%20call%20-%20AI%20agent",
-footName:"Daniel Cohen",footLangs:"Israel · English and Hebrew"
+footName:"Daniel Cohen",footWa:"WhatsApp"
 };
 
 const root=document.documentElement,btn=document.getElementById('lang-btn');
